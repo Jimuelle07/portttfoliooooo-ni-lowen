@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\jomalyne\\portttfoliooooo-ni-lowen\\WebApplication1\\WebApplication1.csproj": {}
+    "C:\\Users\\Hedrix Barcelona\\OneDrive\\Desktop\\PORTPORT\\portttfoliooooo-ni-lowen\\WebApplication1\\WebApplication1.csproj": {}
   },
   "projects": {
-    "C:\\Users\\jomalyne\\portttfoliooooo-ni-lowen\\WebApplication1\\WebApplication1.csproj": {
+    "C:\\Users\\Hedrix Barcelona\\OneDrive\\Desktop\\PORTPORT\\portttfoliooooo-ni-lowen\\WebApplication1\\WebApplication1.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\jomalyne\\portttfoliooooo-ni-lowen\\WebApplication1\\WebApplication1.csproj",
+        "projectUniqueName": "C:\\Users\\Hedrix Barcelona\\OneDrive\\Desktop\\PORTPORT\\portttfoliooooo-ni-lowen\\WebApplication1\\WebApplication1.csproj",
         "projectName": "WebApplication1",
-        "projectPath": "C:\\Users\\jomalyne\\portttfoliooooo-ni-lowen\\WebApplication1\\WebApplication1.csproj",
-        "packagesPath": "C:\\Users\\jomalyne\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\jomalyne\\portttfoliooooo-ni-lowen\\WebApplication1\\obj\\",
+        "projectPath": "C:\\Users\\Hedrix Barcelona\\OneDrive\\Desktop\\PORTPORT\\portttfoliooooo-ni-lowen\\WebApplication1\\WebApplication1.csproj",
+        "packagesPath": "C:\\Users\\Hedrix Barcelona\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Hedrix Barcelona\\OneDrive\\Desktop\\PORTPORT\\portttfoliooooo-ni-lowen\\WebApplication1\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\jomalyne\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\Hedrix Barcelona\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -39,7 +39,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.400"
+        "SdkAnalysisLevel": "11.0.100"
       },
       "frameworks": {
         "net10.0": {
@@ -64,7 +64,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.400/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
